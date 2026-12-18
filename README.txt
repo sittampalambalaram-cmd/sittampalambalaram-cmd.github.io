@@ -2,8 +2,8 @@ SITTAMPALAM BALARAM — PORTFOLIO WEBSITE
 
 GITHUB PAGES
 The portfolio is available at:
-https://sittampalambalaram-cmd.github.io/portfolio/
-GitHub Pages publishes the repository root, which redirects visitors to this portfolio folder.
+https://sittampalambalaram-cmd.github.io/
+GitHub Pages publishes this repository's root as the personal site.
 
 OPEN LOCALLY
 1. Extract the ZIP.
