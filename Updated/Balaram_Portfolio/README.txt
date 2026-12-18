@@ -1,9 +1,9 @@
 SITTAMPALAM BALARAM — PORTFOLIO WEBSITE
 
 GITHUB PAGES
-After the GitHub Actions workflow is pushed to the main branch, the portfolio will be published at:
+The portfolio is available at:
 https://sittampalambalaram-cmd.github.io/portfolio/
-The workflow publishes this folder directly; no build step is required.
+GitHub Pages publishes the repository root, which redirects visitors to this portfolio folder.
 
 OPEN LOCALLY
 1. Extract the ZIP.
